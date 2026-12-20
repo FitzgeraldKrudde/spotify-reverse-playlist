@@ -21,6 +21,7 @@ On Windows you will need WSL (Windows Subsystem for Linux), see:  https://docs.m
 
 As quite some people want to use this script to reverse the tracks but might not have Linux (or Mac) here are also links to public paylists (I have created) with the tracks already reversed:
 
+* 2026 https://open.spotify.com/playlist/5pU8oB637dJG1HMxRst6sC
 * 2024 https://open.spotify.com/playlist/6GKuJYCdWonaNRPjvWqSDJ
 * 2023 https://open.spotify.com/playlist/0AntHD0ZXY56KD37QRiPRH
 * 2022 https://open.spotify.com/playlist/7xmAGBLOlDJuOTEe7p5eoW?si=b3b7ccd086e54ca0
